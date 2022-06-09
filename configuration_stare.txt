@@ -48,4 +48,4 @@ stride_height = 5
 stride_width = 5
 #if running with nohup
 nohup = False
-        
+         
