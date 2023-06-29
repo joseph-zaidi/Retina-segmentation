@@ -89,4 +89,4 @@ print("saving test datasets")
 write_hdf5(img_test, dataset_path + "STARE_dataset_img_test.hdf5")
 write_hdf5(groundTruth_test, dataset_path + "STARE_dataset_groundTruth_test.hdf5")
 write_hdf5(mask_test, dataset_path + "STARE_dataset_mask_test.hdf5")
-                    
+                     
