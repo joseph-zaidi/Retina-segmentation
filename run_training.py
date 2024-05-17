@@ -50,4 +50,4 @@ else:
     os.system(run_GPU +' python ./src/retina_unet_training.py')
 
 # Prediction/testing is run with a different script
-                
+                 
